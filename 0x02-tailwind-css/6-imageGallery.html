@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Grid and Flexbox Layout with Image Gallery</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    @media (max-width: 768px) {
+      main {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body class="p-4">
+  <!-- Header -->
+  <header class="bg-blue-500 text-white p-4">
+    <h1 class="text-3xl">Grid, Flexbox & Image Gallery</h1>
+  </header>
+
+  <!-- Main grid layout -->
+  <main class="grid grid-cols-1 lg:grid-cols-3 gap-4 mt-4 min-h-screen">
+    <!-- Section with flex items -->
+    <section class="lg:col-span-2 flex">
+      <div class="bg-red-200 p-4 w-1/2">Flexbox Item 1</div>
+      <div class="bg-red-400 p-4 w-1/2">Flexbox Item 2</div>
+    </section>
+
+    <!-- Sidebar -->
+    <aside class="bg-green-200 p-4">Sidebar</aside>
+  </main>
+
+  <!-- 🖼️ New Image Gallery Section -->
+  <section class="mt-8">
+    <h2 class="text-2xl font-bold mb-4 text-center">Image Gallery</h2>
+
+    <!-- Responsive grid: 1 column on small screens, 3 on large -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+      <img src= "./images/pic1.jpg" alt="goose" class="w-full h-auto rounded-lg shadow-md">
+      <img src="./images/pic2.jpg" alt="Nature" class="w-full h-auto rounded-lg shadow-md">
+      <img src="./images/pic3.jpg" alt="dog" class="w-full h-auto rounded-lg shadow-md">
+      <img src="./images/pic4.jpg" alt="art" class="w-full h-auto rounded-lg shadow-md">
+      <img src="./images/pic5.jpg" alt="Halloween" class="w-full h-auto rounded-lg shadow-md">
+      <img src="./images/pic6.jpg" alt="Smiley" class="w-full h-auto rounded-lg shadow-md">
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-800 text-white p-4 mt-8 text-center">
+    <p>&copy; 2024 John Doe's Blog</p>
+  </footer>
+</body>
+</html>
