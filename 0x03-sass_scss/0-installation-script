@@ -1,0 +1,11 @@
+STEPS TO INSTALL SASS:
+STEP 1;
+Since you have Node.js and npm installed, run this command:
+npm install -g sass
+STEP 2:
+Installation Anywhere (Optional)
+Install SASS by using the following command if you have node installed:
+npm install sass -v 3.7.4 this checks the versions of npm and Node.js.
+STEP 3:
+After Installation, Verify:
+sass --version
